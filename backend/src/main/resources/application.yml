@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: preloan-sentiment-ai-backend
+
+# Agent 服务地址
+agent:
+  url: http://localhost:8001
+
+logging:
+  level:
+    com.preloansentimentai: DEBUG

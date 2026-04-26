@@ -1,0 +1,40 @@
+# Java
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+agent_env/
+frontend_env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# Model weights (large files)
+*.bin
+*.pt
+*.pth
+*.gguf
+models/
+
+# Data (except small samples)
+data/raw/
+data/processed/
+*.db
+
+# Environment variables
+.env
